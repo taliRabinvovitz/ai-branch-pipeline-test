@@ -1,0 +1,1909 @@
+{
+    "Fox": [
+        {
+            "company": "Fox",
+            "branch_name": "יפו 37",
+            "address": "יפו 37",
+            "city": "ירושלים",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "כנפי נשרים 4",
+            "address": "כנפי נשרים 4",
+            "city": "ירושלים",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון הפיסגה (פסגת זאב)",
+            "address": "קניון הפיסגה",
+            "city": "ירושלים",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון רמות",
+            "address": "קניון רמות",
+            "city": "ירושלים",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון עטרות",
+            "address": "אזור תעשייה עטרות",
+            "city": "ירושלים",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "שדרות ממילא",
+            "address": "שדרות אלרוב ממילא",
+            "city": "ירושלים",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "התחנה המרכזית",
+            "address": "התחנה המרכזית",
+            "city": "ירושלים",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון הדר",
+            "address": "קניון הדר",
+            "city": "ירושלים",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "ישפרו סנטר",
+            "address": "ישפרו סנטר",
+            "city": "ירושלים",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון 1 (מלחה)",
+            "address": "קניון 1 (אזור מלחה)",
+            "city": "ירושלים",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון עזריאלי תל אביב",
+            "address": "קניון עזריאלי תל אביב",
+            "city": "תל אביב",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Merged by exact address: 'קניון עזריאלי תל אביב' in 'תל אביב'"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "דיזנגוף סנטר תל אביב",
+            "address": "דיזנגוף סנטר תל אביב",
+            "city": "תל אביב",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Merged by exact address: 'דיזנגוף סנטר תל אביב' in 'תל אביב'"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון גינדי תל אביב",
+            "address": "קניון גינדי תל אביב",
+            "city": "תל אביב",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Merged by exact address: 'קניון גינדי תל אביב' in 'תל אביב'"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "גן העיר תל אביב",
+            "address": "גן העיר",
+            "city": "תל אביב",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Merged by exact address: 'גן העיר' in 'תל אביב'"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "איכילוב תל אביב",
+            "address": "איכילוב",
+            "city": "תל אביב",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Merged by exact address: 'איכילוב' in 'תל אביב'"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "נמל תל אביב",
+            "address": "נמל תל אביב",
+            "city": "תל אביב",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Merged by exact address: 'נמל תל אביב' in 'תל אביב'"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון מרכז ויצמן תל אביב",
+            "address": "וייצמן 14",
+            "city": "תל אביב",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "רחוב החשמונאים 100",
+            "address": "רחוב החשמונאים 100",
+            "city": "תל אביב",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון חיפה",
+            "address": "דרך משה פלימן 4",
+            "city": "חיפה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "סיטי סנטר",
+            "address": "סיטי סנטר",
+            "city": "חיפה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "עופר גרנד קניון",
+            "address": "עופר גרנד קניון",
+            "city": "חיפה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "חוצות המפרץ",
+            "address": "חוצות המפרץ",
+            "city": "חיפה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "מרכז רפואי רמב\"ם",
+            "address": "מרכז רפואי רמב\"ם",
+            "city": "חיפה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "ביג צ'ק פוסט",
+            "address": "ביג צ'ק פוסט",
+            "city": "חיפה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון סינמול",
+            "address": "קניון סינמול",
+            "city": "חיפה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "גרנד קניון באר שבע",
+            "address": "שד' טוביהו 125",
+            "city": "באר שבע",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קניון עזריאלי הנגב",
+            "address": "קניון עזריאלי הנגב",
+            "city": "באר שבע",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "ביג באר שבע",
+            "address": "דרך חברון 21",
+            "city": "באר שבע",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Merged by complex name similarity: 'ביג באר שבע' in 'באר שבע'"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "קריית הממשלה",
+            "address": "קריית הממשלה",
+            "city": "באר שבע",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "עופר גרנד קניון באר שבע",
+            "address": "עופר גרנד קניון",
+            "city": "באר שבע",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "איירפורט סיטי (מתחם איירפורט סיטי)",
+            "address": "איירפורט סיטי",
+            "city": "איירפורט סיטי",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "בני ברק (כהנמן 82)",
+            "address": "כהנמן 82",
+            "city": "בני ברק",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "גדרה (מרכז המושבה)",
+            "address": "מרכז המושבה",
+            "city": "גדרה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "גן יבנה (קניון פרנדלי גן יבנה)",
+            "address": "קניון פרנדלי גן יבנה",
+            "city": "גן יבנה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "חולון (מתחם חצי חינם)",
+            "address": "חצי חינם",
+            "city": "חולון",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "יבנה (מתחם G)",
+            "address": "מתחם G",
+            "city": "יבנה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "מודיעין מכבים רעות (קניון מוריה מודיעין)",
+            "address": "קניון מוריה מודיעין",
+            "city": "מודיעין מכבים רעות",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "נתניה (מתחם קריית השרון)",
+            "address": "קרית השרון",
+            "city": "נתניה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "נתניה (ביג פולג נתניה)",
+            "address": "ביג פולג נתניה",
+            "city": "נתניה",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "רחובות (קניוני עופר בילו סנטר)",
+            "address": "קניוני עופר בילו סנטר",
+            "city": "רחובות",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "רחובות (קניון רחובות)",
+            "address": "קניון רחובות",
+            "city": "רחובות",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "רמת השרון (ביג פאשן גלילות)",
+            "address": "ביג פאשן גלילות",
+            "city": "רמת השרון",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Fox",
+            "branch_name": "שוהם (מרכז מסחרי שוהם)",
+            "address": "מרכז מסחרי שוהם",
+            "city": "שוהם",
+            "source": "user_provided",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        }
+    ],
+    "Aroma": [
+        {
+            "company": "Aroma",
+            "branch_name": "הלל 18",
+            "address": "הלל 18",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Merged with existing branch (key: ('ירושלים', 'הלל 18')). Updated branch name from 'בית אורגיל' to more detailed 'הלל 18'."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (יפו 42)",
+            "address": "יפו 42",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (אלרוב שדרות ממילא)",
+            "address": "אלרוב שדרות ממילא",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (מחנה יהודה 26)",
+            "address": "מחנה יהודה 26",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (סינמה סיטי)",
+            "address": "סינמה סיטי",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (עמק רפאים 43)",
+            "address": "עמק רפאים 43",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (המרכז הרפואי שערי צדק)",
+            "address": "המרכז הרפואי שערי צדק",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "בית השנהב",
+            "address": "בית הדפוס 12",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (האוניברסיטה העברית)",
+            "address": "האוניברסיטה העברית",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (קניון הדר)",
+            "address": "קניון הדר",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (קניון מלחה)",
+            "address": "קניון מלחה",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (הר הצופים)",
+            "address": "הר הצופים",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (יס פלאנט)",
+            "address": "יס פלאנט",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - ירושלים (תלפיות התעשיה)",
+            "address": "תלפיות התעשיה",
+            "city": "ירושלים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - תל אביב (מנחם בגין 46)",
+            "address": "מנחם בגין 46",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "קניון מרכז ויצמן",
+            "address": "ויצמן 14",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - תל אביב (יגאל אלון 51)",
+            "address": "יגאל אלון 51",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - תל אביב (שדרות שאול המלך 2)",
+            "address": "שדרות שאול המלך 2",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - תל אביב (עזה 19)",
+            "address": "עזה 19",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - תל אביב (קלאוזנר 15)",
+            "address": "קלאוזנר 15",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - תל אביב (הבעש\"ט 12)",
+            "address": "הבעש\"ט 12",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - תל אביב (אלנבי 1)",
+            "address": "אלנבי 1",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - תל אביב (המסגר 9)",
+            "address": "המסגר 9",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "דיזנגוף סנטר - קיוסק ארומה",
+            "address": "דיזנגוף 50",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "ביתן 9 נמל תל אביב",
+            "address": "ביתן 9 נמל תל אביב",
+            "city": "תל אביב",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - חיפה (פז חוף הכרמל)",
+            "address": "פז חוף הכרמל",
+            "city": "חיפה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - חיפה (מרכז רפואי רמב\"ם)",
+            "address": "מרכז רפואי רמב\"ם",
+            "city": "חיפה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "אספרסו בר (סיטי סנטר)",
+            "address": "שדרות בן גוריון 8",
+            "city": "חיפה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - חיפה (דרך שמחה גולן 64)",
+            "address": "דרך שמחה גולן 64",
+            "city": "חיפה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - באר שבע (שדרות ירושלים 4)",
+            "address": "שדרות ירושלים 4",
+            "city": "באר שבע",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - באר שבע (יצחק רגר 57)",
+            "address": "יצחק רגר 57",
+            "city": "באר שבע",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - באר שבע (דרך חברון 21)",
+            "address": "דרך חברון 21",
+            "city": "באר שבע",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - באר שבע (קניון הנגב)",
+            "address": "קניון הנגב",
+            "city": "באר שבע",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - באר שבע (עופר גרנד קניון)",
+            "address": "עופר גרנד קניון",
+            "city": "באר שבע",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - באר שבע (אוניברסיטת בן גוריון בנגב)",
+            "address": "אוניברסיטת בן גוריון בנגב",
+            "city": "באר שבע",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - באר שבע (יצחק רגר 200)",
+            "address": "יצחק רגר 200",
+            "city": "באר שבע",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - מודיעין-מכבים-רעות (שדרות המלאכות 22)",
+            "address": "שדרות המלאכות 22",
+            "city": "מודיעין-מכבים-רעות",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - מודיעין-מכבים-רעות (איספרו סנטר)",
+            "address": "איספרו סנטר",
+            "city": "מודיעין-מכבים-רעות",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - מודיעין-מכבים-רעות (מרכז מוריה)",
+            "address": "מרכז מוריה",
+            "city": "מודיעין-מכבים-רעות",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - מודיעין-מכבים-רעות (עזריאלי)",
+            "address": "עזריאלי",
+            "city": "מודיעין-מכבים-רעות",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - נתניה (קניון הזהב)",
+            "address": "קניון הזהב",
+            "city": "נתניה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - נתניה (צומת פז)",
+            "address": "צומת פז",
+            "city": "נתניה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - נתניה (קניון נעמי)",
+            "address": "קניון נעמי",
+            "city": "נתניה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - פתח תקווה (בית חולים שניידר לילדים (שבא))",
+            "address": "בית חולים שניידר לילדים (שבא)",
+            "city": "פתח תקווה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - פתח תקווה (הקניון הגדול (אבנת))",
+            "address": "הקניון הגדול (אבנת)",
+            "city": "פתח תקווה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - פתח תקווה (אם המושבות)",
+            "address": "אם המושבות",
+            "city": "פתח תקווה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - פתח תקווה (מגדלי גלובל)",
+            "address": "מגדלי גלובל",
+            "city": "פתח תקווה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - רמת גן (קניון איילון)",
+            "address": "קניון איילון",
+            "city": "רמת גן",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - רמת גן (אוניברסיטת בר-אילן)",
+            "address": "אוניברסיטת בר-אילן",
+            "city": "רמת גן",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - רמת גן (מגדל משה אביב (בורסה))",
+            "address": "מגדל משה אביב (בורסה)",
+            "city": "רמת גן",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - רמת גן (בית חולים תל השומר)",
+            "address": "בית חולים תל השומר",
+            "city": "רמת גן",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - כפר סבא (בית חולים מאיר)",
+            "address": "בית חולים מאיר",
+            "city": "כפר סבא",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - כפר סבא (מרכז דימרי)",
+            "address": "מרכז דימרי",
+            "city": "כפר סבא",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - כפר סבא (ג'י סנטר)",
+            "address": "ג'י סנטר",
+            "city": "כפר סבא",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - בת ים (טיילת בת ים)",
+            "address": "טיילת בת ים",
+            "city": "בת ים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - בת ים (קניון בת ים)",
+            "address": "קניון בת ים",
+            "city": "בת ים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - חולון (קניון חולון)",
+            "address": "קניון חולון",
+            "city": "חולון",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - גבעתיים (קניון גבעתיים)",
+            "address": "קניון גבעתיים",
+            "city": "גבעתיים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - רעננה (פארק רעננה)",
+            "address": "פארק רעננה",
+            "city": "רעננה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - אור יהודה (עזריאלי)",
+            "address": "עזריאלי",
+            "city": "אור יהודה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - קרית אונו (קניון קרית אונו)",
+            "address": "קניון קרית אונו",
+            "city": "קרית אונו",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - גבעת שמואל (יונה שפינדל 1)",
+            "address": "יונה שפינדל 1",
+            "city": "גבעת שמואל",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - גבעת שמואל (פז אורלי)",
+            "address": "פז אורלי",
+            "city": "גבעת שמואל",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - לוד (אולם קבלת פנים (נתב\"ג))",
+            "address": "אולם קבלת פנים (נתב\"ג)",
+            "city": "לוד",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - רמת השרון (ביג גלילות)",
+            "address": "ביג גלילות",
+            "city": "רמת השרון",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - הרצליה (הרצליה מרכז)",
+            "address": "הרצליה מרכז",
+            "city": "הרצליה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - רמת השרון (כביש 2)",
+            "address": "כביש 2",
+            "city": "רמת השרון",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - שפיים (רחוב שפיים 1)",
+            "address": "רחוב שפיים 1",
+            "city": "שפיים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - שפיים (חוצות שפיים)",
+            "address": "חוצות שפיים",
+            "city": "שפיים",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - כוכב יאיר (כוכב יאיר)",
+            "address": "כוכב יאיר",
+            "city": "כוכב יאיר",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - בני ברק (מגדל B.S.R 2)",
+            "address": "מגדל B.S.R 2",
+            "city": "בני ברק",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - יקום (צומת יקום)",
+            "address": "צומת יקום",
+            "city": "יקום",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - הוד השרון (מייקס שרונים)",
+            "address": "מייקס שרונים",
+            "city": "הוד השרון",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - בני דרור (צומת בני דרור)",
+            "address": "צומת בני דרור",
+            "city": "בני דרור",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - רופין (צומת רופין)",
+            "address": "צומת רופין",
+            "city": "רופין",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - גדרה (ביג גדרה)",
+            "address": "ביג גדרה",
+            "city": "גדרה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - גן יבנה (פרנדלי גן יבנה)",
+            "address": "פרנדלי גן יבנה",
+            "city": "גן יבנה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - גן יבנה (דור אלון גן יבנה)",
+            "address": "דור אלון גן יבנה",
+            "city": "גן יבנה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - גן יבנה (קניון גן יבנה)",
+            "address": "קניון גן יבנה",
+            "city": "גן יבנה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        },
+        {
+            "company": "Aroma",
+            "branch_name": "Aroma - נס ציונה (רחוב הפטיש 6)",
+            "address": "רחוב הפטיש 6",
+            "city": "נס ציונה",
+            "source": "UserProvidedList",
+            "confidence_score": 8,
+            "reasoning": "Initial branch entry."
+        }
+    ],
+    "Castro": [
+        {
+            "company": "Castro",
+            "branch_name": "קניון ממילא",
+            "address": "יצחק קריב 6",
+            "city": "ירושלים",
+            "source": "קניון ממילא, יצחק קריב 6, ירושלים",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון מלחה (עזריאלי מלחה)",
+            "address": "בית\"ר 1",
+            "city": "ירושלים",
+            "source": "קניון מלחה (עזריאלי מלחה), בית\"ר 1, ירושלים",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון הדר (לב תלפיות)",
+            "address": "פייר קניג 26",
+            "city": "ירושלים",
+            "source": "קניון הדר (לב תלפיות), פייר קניג 26, תלפיות, ירושלים",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "רחוב המלך ג'ורג'",
+            "address": "המלך ג'ורג' 16/17",
+            "city": "ירושלים",
+            "source": "רחוב המלך ג'ורג', המלך ג'ורג' 16/17, ירושלים",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "רחוב בן יהודה",
+            "address": "בן יהודה 1",
+            "city": "ירושלים",
+            "source": "רחוב בן יהודה, בן יהודה 1, ירושלים",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "סינמה סיטי",
+            "address": "שדרות יצחק רבין 10",
+            "city": "ירושלים",
+            "source": "סינמה סיטי, שדרות יצחק רבין 10, ירושלים",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון רמות",
+            "address": "שדרות גולדה מאיר 255 (פינת הקונגרס הציוני)",
+            "city": "ירושלים",
+            "source": "קניון רמות, שדרות גולדה מאיר 255 (פינת הקונגרס הציוני), ירושלים",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "גן עופר גן העיר",
+            "address": "גן עופר גן העיר",
+            "city": "תל אביב יפו",
+            "source": "Castro - תל אביב יפו (גן עופר גן העיר), גן עופר גן העיר, תל אביב יפו",
+            "confidence_score": 10,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "דיזנגוף סנטר",
+            "address": "דיזנגוף סנטר",
+            "city": "תל אביב יפו",
+            "source": "Castro - תל אביב יפו (דיזנגוף סנטר), דיזנגוף סנטר, תל אביב יפו",
+            "confidence_score": 10,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון לב המפרץ",
+            "address": "הסתדרות 55",
+            "city": "חיפה",
+            "source": "קניון לב המפרץ, הסתדרות 55, חיפה",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון חיפה",
+            "address": "פלימן 4",
+            "city": "חיפה",
+            "source": "קניון חיפה, פלימן 4, חיפה",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "עופר גרנד קניון",
+            "address": "חורב 15",
+            "city": "חיפה",
+            "source": "עופר גרנד קניון, חורב 15, חיפה",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון סינמול",
+            "address": "שמחה גולן 54",
+            "city": "חיפה",
+            "source": "קניון סינמול, שמחה גולן 54, חיפה",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "BIG Be'er Sheva",
+            "address": "דרך חברון 21",
+            "city": "באר שבע",
+            "source": "BIG Be'er Sheva, דרך חברון 21, באר שבע",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "Ofer Grand Canyon Be'er Sheva",
+            "address": "שדרות דוד טוביהו 125",
+            "city": "באר שבע",
+            "source": "Ofer Grand Canyon Be'er Sheva, שדרות דוד טוביהו 125, באר שבע",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "G Two",
+            "address": "G Two",
+            "city": "ראשון לציון",
+            "source": "G Two, G Two, ראשון לציון",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון לב ראשל\"צ",
+            "address": "קניון לב ראשל\"צ",
+            "city": "ראשון לציון",
+            "source": "קניון לב ראשל\"צ, קניון לב ראשל\"צ, ראשון לציון",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון עזריאלי ראשונים",
+            "address": "קניון עזריאלי ראשונים",
+            "city": "ראשון לציון",
+            "source": "קניון עזריאלי ראשונים, קניון עזריאלי ראשונים, ראשון לציון",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "מתחם G כפר סבא",
+            "address": "ויצמן 207",
+            "city": "כפר סבא",
+            "source": "מתחם G כפר סבא, ויצמן 207, כפר סבא (מתחם G כפר סבא), כפר סבא",
+            "confidence_score": 9,
+            "reasoning": "Direct extraction from provided list."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "מתחם אושילנד כפר סבא",
+            "address": "מתחם אושילנד כפר סבא",
+            "city": "כפר סבא",
+            "source": "מתחם אושילנד כפר סבא, מתחם אושילנד כפר סבא, כפר סבא",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון כיכר העיר",
+            "address": "קניון כיכר העיר",
+            "city": "כפר סבא",
+            "source": "קניון כיכר העיר, קניון כיכר העיר, כפר סבא",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון כפר סבא הירוקה",
+            "address": "קניון כפר סבא הירוקה",
+            "city": "כפר סבא",
+            "source": "קניון כפר סבא הירוקה, קניון כפר סבא הירוקה, כפר סבא",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "שפיר סנטר",
+            "address": "שפיר סנטר",
+            "city": "ראש העין",
+            "source": "שפיר סנטר, שפיר סנטר, ראש העין",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "נשים",
+            "address": "null",
+            "city": "תל אביב",
+            "source": "נשים, קסטרו - נשים, תל אביב",
+            "confidence_score": 7,
+            "reasoning": "Category-specific entry; no specific address provided."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון רמת אביב",
+            "address": "קניון רמת אביב",
+            "city": "תל אביב",
+            "source": "קניון רמת אביב, קניון רמת אביב, תל אביב",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון עזריאלי רמלה",
+            "address": "קניון עזריאלי רמלה",
+            "city": "רמלה",
+            "source": "קניון עזריאלי רמלה, קניון עזריאלי רמלה, רמלה",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "מרכז קניות סיטי פולג",
+            "address": "מרכז קניות סיטי פולג",
+            "city": "נתניה",
+            "source": "מרכז קניות סיטי פולג, מרכז קניות סיטי פולג, נתניה",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "נשים,גברים וילדים",
+            "address": "null",
+            "city": "נתניה",
+            "source": "נשים,גברים וילדים, קסטרו- נשים,גברים וילדים, נתניה",
+            "confidence_score": 7,
+            "reasoning": "Category-specific entry; no specific address provided."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון עיר ימים",
+            "address": "קניון עיר ימים",
+            "city": "נתניה",
+            "source": "קניון עיר ימים, קניון עיר ימים, נתניה",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "גברים",
+            "address": "null",
+            "city": "חולון",
+            "source": "גברים, קסטרו - גברים, חולון",
+            "confidence_score": 7,
+            "reasoning": "Category-specific entry; no specific address provided."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "נשים, גברים וילדים",
+            "address": "null",
+            "city": "גבעתיים",
+            "source": "נשים, גברים וילדים, קסטרו - נשים, גברים וילדים, גבעתיים",
+            "confidence_score": 7,
+            "reasoning": "Category-specific entry; no specific address provided."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "גברים",
+            "address": "null",
+            "city": "הוד השרון",
+            "source": "גברים, קסטרו - גברים, הוד השרון",
+            "confidence_score": 7,
+            "reasoning": "Category-specific entry; no specific address provided."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "נשים",
+            "address": "null",
+            "city": "מודיעין-מכבים-רעות",
+            "source": "נשים, קסטרו - נשים, מודיעין-מכבים-רעות",
+            "confidence_score": 7,
+            "reasoning": "Category-specific entry; no specific address provided."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "קניון עזריאלי מודיעין",
+            "address": "קניון עזריאלי מודיעין",
+            "city": "מודיעין-מכבים-רעות",
+            "source": "קניון עזריאלי מודיעין, קניון עזריאלי מודיעין, מודיעין-מכבים-רעות",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "נשים, גברים",
+            "address": "null",
+            "city": "בת ים",
+            "source": "נשים, גברים, קסטרו - נשים, גברים, בת ים",
+            "confidence_score": 7,
+            "reasoning": "Category-specific entry; no specific address provided."
+        },
+        {
+            "company": "Castro",
+            "branch_name": "מתחם מסחרי איירפורט סיטי",
+            "address": "מתחם מסחרי איירפורט סיטי",
+            "city": "איירפורט סיטי",
+            "source": "מתחם מסחרי איירפורט סיטי, מתחם מסחרי איירפורט סיטי, איירפורט סיטי",
+            "confidence_score": 8,
+            "reasoning": "Address inferred from branch name (complex name)."
+        }
+    ],
+    "Super-Pharm": [
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - באר שבע (החשמונאים 15)",
+            "address": "החשמונאים 15",
+            "city": "באר שבע",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "ביג באר שבע",
+            "address": "חיל ההנדסה 2",
+            "city": "באר שבע",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "נחל פרת",
+            "address": "נחל פרת",
+            "city": "באר שבע",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "קניון הנגב",
+            "address": "קניון הנגב",
+            "city": "באר שבע",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - באר שבע (ראובן רובין 1)",
+            "address": "ראובן רובין 1",
+            "city": "באר שבע",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - באר שבע (שאול המלך 80)",
+            "address": "שאול המלך 80",
+            "city": "באר שבע",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - באר שבע (שדרות יוהנה ז'בוטינסקי 28)",
+            "address": "שדרות יוהנה ז'בוטינסקי 28",
+            "city": "באר שבע",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "ישפרו פלאנט באר שבע",
+            "address": "ישפרו פלאנט",
+            "city": "באר שבע",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - באר שבע (אוסקר שינדלר 1)",
+            "address": "אוסקר שינדלר 1",
+            "city": "באר שבע",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - באר שבע (דרך המשחררים 70)",
+            "address": "דרך המשחררים 70",
+            "city": "באר שבע",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "אייס",
+            "address": "אייס",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "גרנד קניון",
+            "address": "עופר גרנד קניון",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "חורב",
+            "address": "חורב 15",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "סינמול",
+            "address": "סינמול (לב המפרץ)",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "אח\"י אילת",
+            "address": "שדרות אח\"י אילת 34",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "שדרות בן גוריון",
+            "address": "שדרות בן גוריון 6",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "שדרות הנשיא",
+            "address": "שדרות הנשיא 134",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "אלישבע קפלן",
+            "address": "אלישבע קפלן 16",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "העלייה השנייה",
+            "address": "רחוב העלייה השנייה 8",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "הנביאים",
+            "address": "רחוב הנביאים 18",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "רמת הנשיא (שונית)",
+            "address": "רחוב שונית 12",
+            "city": "חיפה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - ירושלים (בן יהודה 26)",
+            "address": "בן יהודה 26",
+            "city": "ירושלים",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - ירושלים (ההסתדרות 3)",
+            "address": "ההסתדרות 3",
+            "city": "ירושלים",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - ירושלים (הרברט סמואל 1)",
+            "address": "הרברט סמואל 1",
+            "city": "ירושלים",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - ירושלים (יהודה בורלא 5)",
+            "address": "יהודה בורלא 5",
+            "city": "ירושלים",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "קניון ממילא",
+            "address": "קניון ממילא",
+            "city": "ירושלים",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "קניון מלחה",
+            "address": "אגודת ספורט הפועל 1",
+            "city": "ירושלים",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "רב שפע",
+            "address": "קניון רב שפע",
+            "city": "ירושלים",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "קניון רמות",
+            "address": "שדרות גולדה מאיר 255",
+            "city": "ירושלים",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - ירושלים (קינג ג'ורג' 27)",
+            "address": "קינג ג'ורג' 27",
+            "city": "ירושלים",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - ירושלים (עמק רפאים 24)",
+            "address": "עמק רפאים 24",
+            "city": "ירושלים",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "יכין סנטר",
+            "address": "ז'בוטינסקי 126",
+            "city": "פתח תקווה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "עין גנים",
+            "address": "בן ציון גליס 26",
+            "city": "פתח תקווה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - רחובות (בילו 2)",
+            "address": "בילו 2",
+            "city": "רחובות",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "קניון רחובות",
+            "address": "דרך מנחם בגין 14",
+            "city": "רחובות",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - רמלה (הרצל 113)",
+            "address": "הרצל 113",
+            "city": "רמלה",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "קניון הזהב",
+            "address": "סחרוב דוד 21",
+            "city": "ראשון לציון",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "קניון רוטשילד",
+            "address": "רוטשילד 78",
+            "city": "ראשון לציון",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - ראשון לציון (דרך המכבים 16)",
+            "address": "דרך המכבים 16",
+            "city": "ראשון לציון",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - תל אביב (אבן גבירול 153)",
+            "address": "אבן גבירול 153",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - תל אביב (אבא אחימאיר 1)",
+            "address": "אבא אחימאיר 1",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - תל אביב (איינשטיין 7)",
+            "address": "איינשטיין 7",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - תל אביב (אלנבי 115)",
+            "address": "אלנבי 115",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - תל אביב (דיזנגוף 129)",
+            "address": "דיזנגוף 129",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - תל אביב (לוינסקי 108)",
+            "address": "לוינסקי 108",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "מגדלי אלון",
+            "address": "מגדלי אלון",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "לונדון מיניסטור",
+            "address": "שאול המלך 4",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "קניון רמת אביב",
+            "address": "קניון רמת אביב",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "רמת החייל",
+            "address": "רמת החייל",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - תל אביב (שדרות ירושלים 49)",
+            "address": "שדרות ירושלים 49",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - תל אביב (שנקין 62)",
+            "address": "שנקין 62",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        },
+        {
+            "company": "Super-Pharm",
+            "branch_name": "Super-Pharm - תל אביב (רחוב התערוכה 3)",
+            "address": "רחוב התערוכה 3",
+            "city": "תל אביב",
+            "source": "user_list",
+            "confidence_score": 9,
+            "reasoning": "Validated and structured by AI reasoning engine"
+        }
+    ]
+}
