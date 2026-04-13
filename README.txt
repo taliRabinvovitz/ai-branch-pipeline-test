@@ -20,7 +20,7 @@ Model: Gemini 2.5 Flash
 
 Libraries: google-genai, pydantic, asyncio
 
-📋 Prerequisites
+Prerequisites
 חשבון Google Cloud עם פרויקט פעיל.
 
 גישה ל-Vertex AI API מופעלת בפרויקט.
@@ -40,11 +40,11 @@ pip install google-genai pydantic
 
 עדכן את ה-PROJECT_ID למזהה הפרויקט שלך ב-GCP.
 
-🏃 Execution
+Execution
 להרצת ה-Pipeline המלא:
 python main.py
 
-📊 Output
+Output
 בסיום הריצה, המערכת תפיק קובץ בשם final_branches_report.json המכיל את רשימת הסניפים המזוקקת עבור כל החברות שהוגדרו.
 
 הסבר על שדה ה-Reasoning:
