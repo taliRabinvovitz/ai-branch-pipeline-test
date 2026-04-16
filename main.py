@@ -80,15 +80,9 @@ class AIService:
         if len(branches) < 2: return branches
         context = "\n".join([f"- {b.branch_name}, {b.address}, {b.city}" for b in branches])
         prompt = f"""
-        Merge duplicate {company} branches from the list below. 
-        Rules for merging:
-        1. If two entries have the same street address, merge them.
-        2. If entries are in the same complex (e.g., 'Tel Aviv Port' and 'Tel Aviv Port Building 18'), merge them into one.
-        3. Use the most detailed name available.
-        4. Return a clean JSON in the BranchList schema.
-        
-        List:
-        {context}
+        Merge duplicate {company} branches. 
+        Rules: Same address or same mall/complex (e.g. 'Port' and 'Port Building 18') = Merge.
+        List: {context}
         """
         try:
             response = await self.client.aio.models.generate_content(
